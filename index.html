@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+[23/12/2026 03:24 ص] Mimx O: <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
@@ -12,7 +12,8 @@ html { scroll-behavior: smooth; }
 
 body {
   font-family: 'Cairo', sans-serif;
-  background: #0b1530;
+  background: linear-gradient(135deg, #070b24 0%, #0f1a5c 55%, #2a2fb8 100%);
+  background-attachment: fixed;
   color: #f3ecd9;
   line-height: 1.9;
   overflow-x: hidden;
@@ -108,7 +109,7 @@ header { text-align: center; padding: 130px 20px 100px; animation: rise 1s ease 
   color: #d4a843;
   padding: 5px 18px; border-radius: 30px;
   font-size: 15px; margin-bottom: 22px;
-}
+[23/12/2026 03:24 ص] Mimx O: }
 header h1 { font-size: 90px; font-weight: 800; color: #d4a843; text-shadow: 0 0 45px rgba(212, 168, 67, .35); line-height: 1.2; }
 header p { font-size: 24px; margin: 18px auto 38px; opacity: .9; max-width: 640px; }
 .typed { color: #f3d98b; font-weight: 600; min-height: 40px; display: block; margin-bottom: 30px; font-size: 22px; }
@@ -125,6 +126,8 @@ header p { font-size: 24px; margin: 18px auto 38px; opacity: .9; max-width: 640p
 .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(0, 0, 0, .35); }
 .btn.gold { background: #d4a843; color: #0b1530; }
 .btn.line { background: transparent; border: 2px solid #d4a843; color: #d4a843; }
+
+.hero-logo { display: block; width: 220px; height: auto; margin: 0 auto 24px; filter: drop-shadow(0 0 22px rgba(212,168,67,.35)); }
 
 /* ===== الأقسام ===== */
 section { max-width: 1100px; margin: auto; padding: 80px 20px; }
@@ -199,7 +202,7 @@ h2 { font-size: 40px; margin-bottom: 12px; text-align: center; color: #d4a843; }
   user-select: none;
 }
 .ba .after, .ba .before {
-  position: absolute; inset: 0;
+[23/12/2026 03:24 ص] Mimx O: position: absolute; inset: 0;
   display: flex; align-items: center; justify-content: center;
   font-size: 28px; font-weight: 800;
 }
@@ -299,7 +302,7 @@ footer small { display: block; margin-top: 36px; opacity: .55; }
 </div>
 
 <nav>
-  <div class="logo">لمسة</div>
+  <div class="logo">براند <span style="color:#f3d98b">B</span></div>
   <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
   <ul id="menu">
     <li><a href="#services">الخدمات</a></li>
@@ -307,17 +310,40 @@ footer small { display: block; margin-top: 36px; opacity: .55; }
     <li><a href="#works">أعمالي</a></li>
     <li><a href="#prices">الأسعار</a></li>
     <li><a href="#order">اطلب</a></li>
-    <li><a class="cta" href="https://wa.me/201000000000">تواصل معي</a></li>
+    <li><a class="cta" href="https://wa.me/201020525633">تواصل معي</a></li>
   </ul>
 </nav>
-
-<header>
+[23/12/2026 03:24 ص] Mimx O: <header>
   <span class="badge">استوديو تصميم شعارات</span>
-  <h1>لمسة</h1>
+<svg class="hero-logo" viewBox="0 0 600 600" role="img" aria-label="شعار براند">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a87b22"/>
+      <stop offset=".35" stop-color="#f7df8f"/>
+      <stop offset=".65" stop-color="#d4a843"/>
+      <stop offset="1" stop-color="#9c6f1c"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#gold)">
+    <!-- حرف B -->
+    <path fill-rule="evenodd" d="M150 90 H320 C405 90 450 130 450 190 C450 240 415 275 360 290 C435 300 485 345 485 405 C485 475 425 515 330 515 H150 C185 505 200 495 200 470 V135 C200 110 185 100 150 90 Z
+      M262 110 V280 H305 C365 280 390 245 390 190 C390 135 360 110 305 110 Z
+      M262 300 V495 H315 C385 495 418 460 418 400 C418 335 375 300 310 300 Z"/>
+    <!-- خطوط الفرشاة -->
+    <path d="M100 440 C90 530 300 475 430 385 C500 335 545 270 530 215 C600 260 545 355 440 425 C300 520 120 540 100 440 Z"/>
+    <path d="M135 440 C120 370 250 255 450 200 C300 275 170 365 135 440 Z"/>
+    <path d="M330 540 C440 505 520 440 545 370 C545 450 450 530 330 540 Z" opacity=".75"/>
+    <!-- القطرات -->
+    <path d="M335 175 C365 150 390 165 375 185 C360 200 345 185 290 240 C305 210 315 192 335 175 Z"/>
+    <circle cx="80" cy="395" r="7"/><circle cx="530" cy="300" r="9"/><circle cx="545" cy="185" r="6"/><circle cx="465" cy="515" r="6"/>
+  </g>
+</svg>
+
+  <h1>براند</h1>
   <p>شعار يعبّر عن براندك، وهوية تبقى في الذاكرة.</p>
   <span class="typed" id="typed"></span>
   <div class="btns">
-    <a class="btn" href="https://wa.me/201000000000">ابدأ مشروعك على واتساب</a>
+    <a class="btn" href="https://wa.me/201020525633">ابدأ مشروعك على واتساب</a>
     <a class="btn line" href="#works">شاهد أعمالي</a>
   </div>
 </header>
@@ -373,8 +399,7 @@ footer small { display: block; margin-top: 36px; opacity: .55; }
       <div class="work" data-c="tech">ضع شعارك هنا</div>
     </div>
   </section>
-
-  <section id="beforeafter">
+[23/12/2026 03:24 ص] Mimx O: <section id="beforeafter">
     <h2>قبل وبعد</h2>
     <p class="sub">حرّك الشريط لترى الفرق، واستبدل النصين بصورتين من أعمالك</p>
     <div class="ba">
@@ -384,7 +409,7 @@ footer small { display: block; margin-top: 36px; opacity: .55; }
     </div>
   </section>
 
-  <section id="prices">
+<section id="prices">
     <h2>الأسعار</h2>
     <p class="sub">أسعار مناسبة لبداية مشروعك</p>
     <div class="grid">
@@ -410,9 +435,9 @@ footer small { display: block; margin-top: 36px; opacity: .55; }
     <h2>آراء العملاء</h2>
     <p class="sub">استبدل هذه الآراء بآراء عملائك الحقيقية</p>
     <div class="grid">
-      <div class="card reveal"><p class="quote">"شعار أنيق وسريع في التسليم، شكراً يا معاذ."</p><span class="who">عميل مطعم</span></div>
-      <div class="card reveal"><p class="quote">"فهم فكرتي من أول مرة وطلع الشعار أحلى مما توقعت."</p><span class="who">صاحب متجر</span></div>
-      <div class="card reveal"><p class="quote">"تعامل راقي وتعديلات من غير تعقيد."</p><span class="who">شركة ناشئة</span></div>
+      <div class="card reveal"><p class="quote">هنا رأي عميل حقيقي</p><span class="who">اسم العميل</span></div>
+      <div class="card reveal"><p class="quote">هنا رأي عميل حقيقي</p><span class="who">اسم العميل</span></div>
+      <div class="card reveal"><p class="quote">هنا رأي عميل حقيقي</p><span class="who">اسم العميل</span></div>
     </div>
   </section>
 
@@ -461,15 +486,15 @@ footer small { display: block; margin-top: 36px; opacity: .55; }
 
 <footer>
   <h2>جاهز نبدأ شعار مشروعك؟</h2>
-  <a class="btn" href="https://wa.me/201000000000">كلمني على واتساب</a>
-  <small>© لمسة، جميع الحقوق محفوظة</small>
+  <a class="btn" href="https://wa.me/201020525633">كلمني على واتساب</a>
+  <small>© براند، جميع الحقوق محفوظة</small>
 </footer>
 
 <button id="top" aria-label="لأعلى">↑</button>
 
 <script>
 const $ = id => document.getElementById(id);
-const PHONE = '201000000000';
+const PHONE = '201020525633';
 
 // زر الرجوع لأعلى + شريط التقدم
 $('top').onclick = () => window.scrollTo({ top: 0 });
@@ -482,8 +507,7 @@ window.addEventListener('scroll', () => {
 // قائمة الموبايل
 $('menuBtn').onclick = () => $('menu').classList.toggle('open');
 document.querySelectorAll('#menu a').forEach(a => a.onclick = () => $('menu').classList.remove('open'));
-
-// الكتابة المتحركة
+[23/12/2026 03:24 ص] Mimx O: // الكتابة المتحركة
 const words = ['شعارات للمطاعم', 'شعارات للمتاجر', 'هوية بصرية كاملة'];
 let w = 0, c = 0, del = false;
 function type() {
@@ -498,41 +522,4 @@ function type() {
 type();
 
 // ظهور العناصر عند التمرير
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-}), { threshold: .15 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-// عدّاد الأرقام
-document.querySelectorAll('[data-n]').forEach(el => {
-  let n = 0;
-  const i = setInterval(() => {
-    el.textContent = ++n;
-    if (n >= +el.dataset.n) clearInterval(i);
-  }, 250);
-});
-
-// فلتر الأعمال
-document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
-  document.querySelectorAll('.filters button').forEach(x => x.classList.remove('on'));
-  b.classList.add('on');
-  document.querySelectorAll('.work').forEach(x =>
-    x.classList.toggle('hide', b.dataset.f !== 'all' && x.dataset.c !== b.dataset.f));
-});
-
-// قبل وبعد
-$('rg').oninput = e => $('bf').style.width = e.target.value + '%';
-
-// حساب الإجمالي
-const total = () => +$('pk').value + ($('fast').checked ? 50 : 0);
-$('pk').onchange = $('fast').onchange = () => $('tt').textContent = total();
-
-// إرسال الطلب على واتساب
-$('form').onsubmit = e => {
-  e.preventDefault();
-  const msg = `مرحباً، أنا ${$('nm').value}\nالبراند: ${$('br').value}\nالباقة: ${$('pk').selectedOptions[0].text}\nالإجمالي: ${total()} جنيه\nالفكرة: ${$('ds').value}`;
-  window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg));
-};
-</script>
-</body>
-</html>
+const io = new IntersectionObserver(es =>
